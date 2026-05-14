@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "global-crisis-simulation-server": "file:.."
+  }
+}
